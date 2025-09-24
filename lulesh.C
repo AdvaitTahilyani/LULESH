@@ -198,13 +198,6 @@ void Main::allDone()
     CkExit();
 }
 
-// Method to start load balancing (can be called periodically)
-// void Main::startLoadBalancing()
-// {
-//     // Trigger load balancing across the array
-//     luleshArray.startLB();
-// }
-
 void Main::reductionComplete(CkReductionMsg *msg)
 {
     // Handle global reductions for timestep calculation
@@ -270,44 +263,6 @@ LuleshChare::~LuleshChare()
 {
     delete domain;
 }
-
-// Migration constructor for load balancing
-// LuleshChare::LuleshChare(CkMigrateMessage *msg)
-// {
-//     // This constructor is called during migration
-//     // Domain object will be reconstructed via pup
-//     domain = nullptr;
-//     pendingBoundaryMsgs = 0;
-//     for (int i = 0; i < 26; i++)
-//     {
-//         boundaryMsgCount[i] = 0;
-//     }
-//     maxIterations = 0;
-//     iterations = 0;
-// }
-
-// Pup function for serialization during migration
-// void LuleshChare::pup(PUP::er &p)
-// {
-//     // Call parent pup
-//     ArrayElement3D::pup(p);
-//
-//     // Pup simple member variables
-//     p | pendingBoundaryMsgs;
-//     p | maxIterations;
-//     p | iterations;
-//     PUParray(p, boundaryMsgCount, 26);
-//
-//     // Handle domain serialization
-//     if (p.isUnpacking()) {
-//         // During unpacking, create a new domain object with migration constructor
-//         domain = new Domain(CkMigrateMessage::ckNew());
-//     }
-//
-//     if (domain != nullptr) {
-//         domain->pup(p);
-//     }
-// }
 
 void LuleshChare::timeStep()
 {
@@ -622,19 +577,4 @@ void LuleshChare::startTimeStep()
     // This method can be used to start individual timesteps if needed
     // For now, it's not used in the SDAG flow
 }
-
-// Include the main function
-// void LuleshChare::startLB()
-// {
-//     // Enable automatic load balancing
-//     // This will use the default load balancer (usually GreedyLB)
-//     AtSync();
-// }
-
-// void LuleshChare::ResumeFromSync()
-// {
-//     // Called after load balancing is complete
-//     // Resume normal operation
-// }
-
 #include "lulesh.def.h"
