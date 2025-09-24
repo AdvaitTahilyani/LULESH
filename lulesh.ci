@@ -1,0 +1,89 @@
+mainmodule lulesh {
+  // Read-only global variables
+  readonly CProxy_Main mainProxy;
+  readonly CProxy_LuleshChare luleshArray;
+  readonly int numElements;
+  readonly int nx;
+  readonly int tp;
+  readonly int numReg;
+  readonly int balance;
+  readonly int cost;
+  readonly int its;
+  readonly int quiet;
+  readonly int showProg;
+  readonly int viz;
+  readonly int numFiles;
+  readonly double stoptime;
+  readonly double dtfixed;
+  
+  // Message types for communication
+  message BoundaryMsg {
+    int msgType;
+    int faceId;
+    int numFields;
+    int dataSize;
+    double data[];
+  };
+  
+  message ReductionMsg {
+    double dtcourant;
+    double dthydro;
+    double gnewdt;
+    int elemId;
+  };
+  
+  message InitMsg {
+    double einit;
+  };
+
+  // Main chare
+  mainchare Main {
+    entry Main(CkArgMsg* m);
+    entry void timeStepComplete();
+    entry void reductionComplete(CkReductionMsg* msg);
+    entry void allDone();
+  };
+
+  // Array of LULESH domain chares
+  array [3D] LuleshChare {
+    entry LuleshChare(InitMsg* msg);
+    
+    // SDAG entry points
+    entry void startTimeStep();
+    entry [reductiontarget] void allReduceDone();
+    
+    // Communication entry points for boundary data
+    entry void recvBoundaryData(BoundaryMsg* msg);
+    entry void recvEdgeData(BoundaryMsg* msg);
+    entry void recvCornerData(BoundaryMsg* msg);
+    
+    // Termination
+    entry void terminate();
+    
+    // Load balancing (commented out for now)
+    // entry void startLB();
+    // entry void ResumeFromSync();
+    
+    // SDAG control flow
+    entry void runSimulation() {
+      serial "init" {
+        iterations = 0;
+      }
+      
+      for (iterations = 0; iterations < maxIterations; iterations++) {
+        serial "compute" {
+          doTimeStep();
+        }
+        
+        // Use barrier synchronization
+        when allReduceDone() serial "continue" {
+          // Continue to next iteration
+        }
+      }
+      
+      serial "finish" {
+        contribute(CkCallback(CkIndex_Main::allDone(), mainProxy));
+      }
+    };
+  };
+};

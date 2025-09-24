@@ -1,0 +1,647 @@
+Running problem size 3^3 per domain until completion
+Num processors: 1
+Total number of elements: 27 
+
+To run other sizes, use -s <integer>.
+To run a fixed number of iterations, use -i <integer>.
+To run a more or less balanced region set, use -b <integer>.
+To change the relative costs of regions, use -c <integer>.
+To print out progress, use -p
+To write an output file for VisIt, use -v
+See help (-h) for more options
+
+MPI [rank 0] Iteration 0: Starting timestep
+MPI [rank 0] Initial: time=0.000000e+00, dt=1.225726e-03
+MPI [rank 0] After TimeIncrement: dt=1.225726e-03
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcForceForNodes: EXIT node1 force=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(0.000000e+00,0.000000e+00,0.000000e+00) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: ENTRY dt=1.225726e-03 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=1.225726e-03 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 1: force=(0.00000000e+00,0.00000000e+00,0.00000000e+00) p=0.00000000e+00 q=0.00000000e+00 vol=1.00000000e+00 time=1.22572647e-03 dt=1.22572647e-03
+DEBUG CalcKinematicsForElems elem0: volume=5.273438e-02, volo=5.273438e-02, v=1.000000e+00, vnew=1.000000e+00, delv=0.000000e+00
+DEBUG elem0 coords: x=(0.000,0.375,0.375,0.000,0.000,0.375,0.375,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.375,0.375,0.000,0.000,0.375,0.375)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.375,0.375,0.375,0.375)
+DEBUG elem0 velocities: xd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(0.000000e+00,0.000000e+00,0.000000e+00)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.000000e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=1.000000e+20, dthydro=1.000000e+20
+MPI [rank 0] End timestep: time=1.225726e-03, dt=1.225726e-03
+MPI [rank 0] Iteration 1: Starting timestep
+MPI [rank 0] Initial: time=1.225726e-03, dt=1.225726e-03
+MPI [rank 0] After TimeIncrement: dt=1.470872e-03
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-2.742185e+02,-2.742185e+02,-2.742185e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(2.742185e+02,-2.742185e+02,-2.742185e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-2.742185e+02,-2.742185e+02,-2.742185e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-4.159996e+04,-4.159996e+04,-4.159996e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=1.470872e-03 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=1.470872e-03 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 2: force=(-2.74218472e+02,-2.74218472e+02,-2.74218472e+02) p=7.79999210e+03 q=0.00000000e+00 vol=1.00000000e+00 time=2.69659822e-03 dt=1.47087176e-03
+DEBUG CalcKinematicsForElems elem0: volume=6.409035e-02, volo=5.273438e-02, v=1.000000e+00, vnew=1.215343e+00, delv=2.153430e-01
+DEBUG elem0 coords: x=(0.000,0.420,0.398,0.000,0.000,0.398,0.386,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.398,0.420,0.000,0.000,0.386,0.398)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.420,0.398,0.386,0.398)
+DEBUG elem0 velocities: xd=(0.000000e+00,3.059410e+01,1.529705e+01,0.000000e+00,0.000000e+00,1.529705e+01,7.648525e+00,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,1.529705e+01,3.059410e+01,0.000000e+00,0.000000e+00,7.648525e+00,1.529705e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,3.059410e+01,1.529705e+01,7.648525e+00,1.529705e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-2.742185e+02,-2.742185e+02,-2.742185e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.215343e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=2.376599e-03, dthydro=7.562381e-04
+MPI [rank 0] End timestep: time=2.696598e-03, dt=1.470872e-03
+MPI [rank 0] Iteration 2: Starting timestep
+MPI [rank 0] Initial: time=2.696598e-03, dt=1.470872e-03
+MPI [rank 0] After TimeIncrement: dt=5.041587e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-2.169298e+02,-2.169298e+02,-2.169298e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(1.827645e+02,-2.344677e+02,-2.344677e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-2.169298e+02,-2.169298e+02,-2.169298e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-3.290906e+04,-3.290906e+04,-3.290906e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=5.041587e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=5.041587e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 3: force=(-2.16929820e+02,-2.16929820e+02,-2.16929820e+02) p=5.63554787e+03 q=0.00000000e+00 vol=1.21534300e+00 time=3.20075697e-03 dt=5.04158746e-04
+DEBUG CalcKinematicsForElems elem0: volume=6.944460e-02, volo=5.273438e-02, v=1.215343e+00, vnew=1.316875e+00, delv=1.015323e-01
+DEBUG elem0 coords: x=(0.000,0.439,0.407,0.000,0.000,0.407,0.391,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.407,0.439,0.000,0.000,0.391,0.407)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.439,0.407,0.391,0.407)
+DEBUG elem0 velocities: xd=(0.000000e+00,3.758327e+01,1.966373e+01,0.000000e+00,0.000000e+00,1.966373e+01,1.006956e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,1.966373e+01,3.758327e+01,0.000000e+00,0.000000e+00,1.006956e+01,1.966373e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,3.758327e+01,1.966373e+01,1.006956e+01,1.966373e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-2.169298e+02,-2.169298e+02,-2.169298e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.316875e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=1.775688e-03, dthydro=6.315175e-04
+MPI [rank 0] End timestep: time=3.200757e-03, dt=5.041587e-04
+MPI [rank 0] Iteration 3: Starting timestep
+MPI [rank 0] Initial: time=3.200757e-03, dt=5.041587e-04
+MPI [rank 0] After TimeIncrement: dt=4.210117e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-2.002485e+02,-2.002485e+02,-2.002485e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(1.546359e+02,-2.223694e+02,-2.223694e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-2.002485e+02,-2.002485e+02,-2.002485e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-3.037844e+04,-3.037844e+04,-3.037844e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=4.210117e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=4.210117e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 4: force=(-2.00248483e+02,-2.00248483e+02,-2.00248483e+02) p=4.93014865e+03 q=0.00000000e+00 vol=1.31687531e+00 time=3.62176866e-03 dt=4.21011688e-04
+DEBUG CalcKinematicsForElems elem0: volume=7.487234e-02, volo=5.273438e-02, v=1.316875e+00, vnew=1.419801e+00, delv=1.029261e-01
+DEBUG elem0 coords: x=(0.000,0.457,0.417,0.000,0.000,0.417,0.396,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.417,0.457,0.000,0.000,0.396,0.417)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.457,0.417,0.396,0.417)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.252149e+01,2.298011e+01,0.000000e+00,0.000000e+00,2.298011e+01,1.200754e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,2.298011e+01,4.252149e+01,0.000000e+00,0.000000e+00,1.200754e+01,2.298011e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.252149e+01,2.298011e+01,1.200754e+01,2.298011e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-2.002485e+02,-2.002485e+02,-2.002485e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.419801e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=1.486438e-03, dthydro=5.629736e-04
+MPI [rank 0] End timestep: time=3.621769e-03, dt=4.210117e-04
+MPI [rank 0] Iteration 4: Starting timestep
+MPI [rank 0] Initial: time=3.621769e-03, dt=4.210117e-04
+MPI [rank 0] After TimeIncrement: dt=3.753157e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.865214e+02,-1.865214e+02,-1.865214e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(1.310830e+02,-2.120763e+02,-2.120763e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.865214e+02,-1.865214e+02,-1.865214e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-2.829599e+04,-2.829599e+04,-2.829599e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.753157e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.753157e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 5: force=(-1.86521434e+02,-1.86521434e+02,-1.86521434e+02) p=4.34899176e+03 q=0.00000000e+00 vol=1.41980140e+00 time=3.99708437e-03 dt=3.75315708e-04
+DEBUG CalcKinematicsForElems elem0: volume=8.048803e-02, volo=5.273438e-02, v=1.419801e+00, vnew=1.526292e+00, delv=1.064902e-01
+DEBUG elem0 coords: x=(0.000,0.474,0.427,0.000,0.000,0.427,0.402,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.427,0.474,0.000,0.000,0.402,0.427)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.474,0.427,0.402,0.427)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.625321e+01,2.566033e+01,0.000000e+00,0.000000e+00,2.566033e+01,1.365586e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,2.566033e+01,4.625321e+01,0.000000e+00,0.000000e+00,1.365586e+01,2.566033e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.625321e+01,2.566033e+01,1.365586e+01,2.566033e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.865214e+02,-1.865214e+02,-1.865214e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.526292e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=1.303257e-03, dthydro=5.227465e-04
+MPI [rank 0] End timestep: time=3.997084e-03, dt=3.753157e-04
+MPI [rank 0] Iteration 5: Starting timestep
+MPI [rank 0] Initial: time=3.997084e-03, dt=3.753157e-04
+MPI [rank 0] After TimeIncrement: dt=3.484977e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.746300e+02,-1.746300e+02,-1.746300e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(1.103358e+02,-2.029547e+02,-2.029547e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.746300e+02,-1.746300e+02,-1.746300e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-2.649202e+04,-2.649202e+04,-2.649202e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.484977e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.484977e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 6: force=(-1.74629984e+02,-1.74629984e+02,-1.74629984e+02) p=3.85512845e+03 q=0.00000000e+00 vol=1.52629160e+00 time=4.34558205e-03 dt=3.48497682e-04
+DEBUG CalcKinematicsForElems elem0: volume=8.638409e-02, volo=5.273438e-02, v=1.526292e+00, vnew=1.638098e+00, delv=1.118067e-01
+DEBUG elem0 coords: x=(0.000,0.491,0.436,0.000,0.000,0.436,0.407,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.436,0.491,0.000,0.000,0.407,0.436)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.491,0.436,0.407,0.436)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.916985e+01,2.790344e+01,0.000000e+00,0.000000e+00,2.790344e+01,1.510890e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,2.790344e+01,4.916985e+01,0.000000e+00,0.000000e+00,1.510890e+01,2.790344e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.916985e+01,2.790344e+01,1.510890e+01,2.790344e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.746300e+02,-1.746300e+02,-1.746300e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.638098e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=1.173608e-03, dthydro=4.969972e-04
+MPI [rank 0] End timestep: time=4.345582e-03, dt=3.484977e-04
+MPI [rank 0] Iteration 6: Starting timestep
+MPI [rank 0] Initial: time=4.345582e-03, dt=3.484977e-04
+MPI [rank 0] After TimeIncrement: dt=3.313315e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.639977e+02,-1.639977e+02,-1.639977e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(9.145326e+01,-1.946509e+02,-1.946509e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.639977e+02,-1.639977e+02,-1.639977e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-2.487906e+04,-2.487906e+04,-2.487906e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.313315e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.313315e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 7: force=(-1.63997721e+02,-1.63997721e+02,-1.63997721e+02) p=3.42663790e+03 q=0.00000000e+00 vol=1.63809832e+00 time=4.67691351e-03 dt=3.31331460e-04
+DEBUG CalcKinematicsForElems elem0: volume=9.261372e-02, volo=5.273438e-02, v=1.638098e+00, vnew=1.756231e+00, delv=1.181322e-01
+DEBUG elem0 coords: x=(0.000,0.508,0.446,0.000,0.000,0.446,0.412,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.446,0.508,0.000,0.000,0.412,0.446)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.508,0.446,0.412,0.446)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.146826e+01,2.980870e+01,0.000000e+00,0.000000e+00,2.980870e+01,1.641281e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,2.980870e+01,5.146826e+01,0.000000e+00,0.000000e+00,1.641281e+01,2.980870e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.146826e+01,2.980870e+01,1.641281e+01,2.980870e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.639977e+02,-1.639977e+02,-1.639977e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.756231e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=1.075673e-03, dthydro=4.800454e-04
+MPI [rank 0] End timestep: time=4.676914e-03, dt=3.313315e-04
+MPI [rank 0] Iteration 7: Starting timestep
+MPI [rank 0] Initial: time=4.676914e-03, dt=3.313315e-04
+MPI [rank 0] After TimeIncrement: dt=3.200302e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.543320e+02,-1.543320e+02,-1.543320e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(7.395646e+01,-1.869760e+02,-1.869760e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.543320e+02,-1.543320e+02,-1.543320e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-2.341274e+04,-2.341274e+04,-2.341274e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.200302e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.200302e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 8: force=(-1.54332048e+02,-1.54332048e+02,-1.54332048e+02) p=3.05116514e+03 q=0.00000000e+00 vol=1.75623056e+00 time=4.99694375e-03 dt=3.20030242e-04
+DEBUG CalcKinematicsForElems elem0: volume=9.921703e-02, volo=5.273438e-02, v=1.756231e+00, vnew=1.881449e+00, delv=1.252183e-01
+DEBUG elem0 coords: x=(0.000,0.525,0.456,0.000,0.000,0.456,0.418,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.456,0.525,0.000,0.000,0.418,0.456)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.525,0.456,0.418,0.456)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.326355e+01,3.143332e+01,0.000000e+00,0.000000e+00,3.143332e+01,1.759356e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.143332e+01,5.326355e+01,0.000000e+00,0.000000e+00,1.759356e+01,3.143332e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.326355e+01,3.143332e+01,1.759356e+01,3.143332e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.543320e+02,-1.543320e+02,-1.543320e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=1.881449e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=9.985247e-04, dthydro=4.690504e-04
+MPI [rank 0] End timestep: time=4.996944e-03, dt=3.200302e-04
+MPI [rank 0] Iteration 8: Starting timestep
+MPI [rank 0] Initial: time=4.996944e-03, dt=3.200302e-04
+MPI [rank 0] After TimeIncrement: dt=3.127003e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.454549e+02,-1.454549e+02,-1.454549e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(5.756155e+01,-1.798044e+02,-1.798044e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.454549e+02,-1.454549e+02,-1.454549e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-2.206605e+04,-2.206605e+04,-2.206605e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.127003e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.127003e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 9: force=(-1.45454897e+02,-1.45454897e+02,-1.45454897e+02) p=2.72028465e+03 q=0.00000000e+00 vol=1.88144881e+00 time=5.30964402e-03 dt=3.12700268e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.062287e-01, volo=5.273438e-02, v=1.881449e+00, vnew=2.014412e+00, delv=1.329627e-01
+DEBUG elem0 coords: x=(0.000,0.543,0.467,0.000,0.000,0.467,0.424,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.467,0.543,0.000,0.000,0.424,0.467)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.543,0.467,0.424,0.467)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.462884e+01,3.281273e+01,0.000000e+00,0.000000e+00,3.281273e+01,1.866666e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.281273e+01,5.462884e+01,0.000000e+00,0.000000e+00,1.866666e+01,3.281273e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.462884e+01,3.281273e+01,1.866666e+01,3.281273e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.454549e+02,-1.454549e+02,-1.454549e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=2.014412e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=9.359928e-04, dthydro=4.624359e-04
+MPI [rank 0] End timestep: time=5.309644e-03, dt=3.127003e-04
+MPI [rank 0] Iteration 9: Starting timestep
+MPI [rank 0] Initial: time=5.309644e-03, dt=3.127003e-04
+MPI [rank 0] After TimeIncrement: dt=3.082906e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.372459e+02,-1.372459e+02,-1.372459e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(4.209116e+01,-1.730421e+02,-1.730421e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.372459e+02,-1.372459e+02,-1.372459e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-2.082072e+04,-2.082072e+04,-2.082072e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.082906e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.082906e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 10: force=(-1.37245941e+02,-1.37245941e+02,-1.37245941e+02) p=2.42766153e+03 q=0.00000000e+00 vol=2.01441152e+00 time=5.61793462e-03 dt=3.08290603e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.136813e-01, volo=5.273438e-02, v=2.014412e+00, vnew=2.155735e+00, delv=1.413232e-01
+DEBUG elem0 coords: x=(0.000,0.560,0.477,0.000,0.000,0.477,0.430,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.477,0.560,0.000,0.000,0.430,0.477)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.560,0.477,0.430,0.477)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.561312e+01,3.396964e+01,0.000000e+00,0.000000e+00,3.396964e+01,1.964147e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.396964e+01,5.561312e+01,0.000000e+00,0.000000e+00,1.964147e+01,3.396964e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.561312e+01,3.396964e+01,1.964147e+01,3.396964e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.372459e+02,-1.372459e+02,-1.372459e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=2.155735e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=8.843019e-04, dthydro=4.592721e-04
+MPI [rank 0] End timestep: time=5.617935e-03, dt=3.082906e-04
+MPI [rank 0] Iteration 10: Starting timestep
+MPI [rank 0] Initial: time=5.617935e-03, dt=3.082906e-04
+MPI [rank 0] After TimeIncrement: dt=3.699487e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.296178e+02,-1.296178e+02,-1.296178e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(2.743665e+01,-1.666129e+02,-1.666129e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.296178e+02,-1.296178e+02,-1.296178e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.966350e+04,-1.966350e+04,-1.966350e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.699487e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.699487e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 11: force=(-1.29617821e+02,-1.29617821e+02,-1.29617821e+02) p=2.16825178e+03 q=0.00000000e+00 vol=2.15573468e+00 time=5.98788335e-03 dt=3.69948724e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.233506e-01, volo=5.273438e-02, v=2.155735e+00, vnew=2.339093e+00, delv=1.833585e-01
+DEBUG elem0 coords: x=(0.000,0.581,0.490,0.000,0.000,0.490,0.437,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.490,0.581,0.000,0.000,0.437,0.490)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.581,0.490,0.437,0.490)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.638303e+01,3.511635e+01,0.000000e+00,0.000000e+00,3.511635e+01,2.070710e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.511635e+01,5.638303e+01,0.000000e+00,0.000000e+00,2.070710e+01,3.511635e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.638303e+01,3.511635e+01,2.070710e+01,3.511635e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.296178e+02,-1.296178e+02,-1.296178e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=2.339093e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=8.353836e-04, dthydro=4.578387e-04
+MPI [rank 0] End timestep: time=5.987883e-03, dt=3.699487e-04
+MPI [rank 0] Iteration 11: Starting timestep
+MPI [rank 0] Initial: time=5.987883e-03, dt=3.699487e-04
+MPI [rank 0] After TimeIncrement: dt=4.176918e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.210360e+02,-1.210360e+02,-1.210360e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(1.056599e+01,-1.592392e+02,-1.592392e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.210360e+02,-1.210360e+02,-1.210360e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.836161e+04,-1.836161e+04,-1.836161e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=4.176918e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=4.176918e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 12: force=(-1.21036015e+02,-1.21036015e+02,-1.21036015e+02) p=1.89244334e+03 q=0.00000000e+00 vol=2.33909319e+00 time=6.40557516e-03 dt=4.17691811e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.351773e-01, volo=5.273438e-02, v=2.339093e+00, vnew=2.563361e+00, delv=2.242681e-01
+DEBUG elem0 coords: x=(0.000,0.604,0.505,0.000,0.000,0.505,0.446,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.505,0.604,0.000,0.000,0.446,0.505)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.604,0.505,0.446,0.505)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.671779e+01,3.608222e+01,0.000000e+00,0.000000e+00,3.608222e+01,2.176115e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.608222e+01,5.671779e+01,0.000000e+00,0.000000e+00,2.176115e+01,3.608222e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.671779e+01,3.608222e+01,2.176115e+01,3.608222e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.210360e+02,-1.210360e+02,-1.210360e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=2.563361e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=7.897075e-04, dthydro=4.608885e-04
+MPI [rank 0] End timestep: time=6.405575e-03, dt=4.176918e-04
+MPI [rank 0] Iteration 12: Starting timestep
+MPI [rank 0] Initial: time=6.405575e-03, dt=4.176918e-04
+MPI [rank 0] After TimeIncrement: dt=3.948538e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.121294e+02,-1.121294e+02,-1.121294e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(-7.277600e+00,-1.513078e+02,-1.513078e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.121294e+02,-1.121294e+02,-1.121294e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.701044e+04,-1.701044e+04,-1.701044e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.948538e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.948538e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 13: force=(-1.12129353e+02,-1.12129353e+02,-1.12129353e+02) p=1.62462346e+03 q=0.00000000e+00 vol=2.56336126e+00 time=6.80042892e-03 dt=3.94853759e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.471728e-01, volo=5.273438e-02, v=2.563361e+00, vnew=2.790831e+00, delv=2.274702e-01
+DEBUG elem0 coords: x=(0.000,0.627,0.520,0.000,0.000,0.520,0.455,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.520,0.627,0.000,0.000,0.455,0.520)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.627,0.520,0.455,0.520)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.649982e+01,3.664745e+01,0.000000e+00,0.000000e+00,3.664745e+01,2.259035e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.664745e+01,5.649982e+01,0.000000e+00,0.000000e+00,2.259035e+01,3.664745e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.649982e+01,3.664745e+01,2.259035e+01,3.664745e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.121294e+02,-1.121294e+02,-1.121294e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=2.790831e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=7.442209e-04, dthydro=4.691026e-04
+MPI [rank 0] End timestep: time=6.800429e-03, dt=3.948538e-04
+MPI [rank 0] Iteration 13: Starting timestep
+MPI [rank 0] Initial: time=6.800429e-03, dt=3.948538e-04
+MPI [rank 0] After TimeIncrement: dt=3.721104e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-1.044911e+02,-1.044911e+02,-1.044911e+02)
+DEBUG CalcForceForNodes: EXIT node1 force=(-2.255764e+01,-1.440745e+02,-1.440745e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-1.044911e+02,-1.044911e+02,-1.044911e+02) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.585169e+04,-1.585169e+04,-1.585169e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.721104e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.721104e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 14: force=(-1.04491137e+02,-1.04491137e+02,-1.04491137e+02) p=1.40998111e+03 q=0.00000000e+00 vol=2.79083149e+00 time=7.17253936e-03 dt=3.72110447e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.591483e-01, volo=5.273438e-02, v=2.790831e+00, vnew=3.017923e+00, delv=2.270919e-01
+DEBUG elem0 coords: x=(0.000,0.647,0.533,0.000,0.000,0.533,0.464,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.533,0.647,0.000,0.000,0.464,0.533)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.647,0.533,0.464,0.533)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.586312e+01,3.688038e+01,0.000000e+00,0.000000e+00,3.688038e+01,2.321812e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.688038e+01,5.586312e+01,0.000000e+00,0.000000e+00,2.321812e+01,3.688038e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.586312e+01,3.688038e+01,2.321812e+01,3.688038e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-1.044911e+02,-1.044911e+02,-1.044911e+02)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=3.017923e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.986926e-04, dthydro=4.803088e-04
+MPI [rank 0] End timestep: time=7.172539e-03, dt=3.721104e-04
+MPI [rank 0] Iteration 14: Starting timestep
+MPI [rank 0] Initial: time=7.172539e-03, dt=3.721104e-04
+MPI [rank 0] After TimeIncrement: dt=3.493463e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-9.794637e+01,-9.794637e+01,-9.794637e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-3.533395e+01,-1.374457e+02,-1.374457e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-9.794637e+01,-9.794637e+01,-9.794637e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.485883e+04,-1.485883e+04,-1.485883e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.493463e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.493463e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 15: force=(-9.79463709e+01,-9.79463709e+01,-9.79463709e+01) p=1.23762517e+03 q=0.00000000e+00 vol=3.01792341e+00 time=7.52188564e-03 dt=3.49346281e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.709282e-01, volo=5.273438e-02, v=3.017923e+00, vnew=3.241305e+00, delv=2.233816e-01
+DEBUG elem0 coords: x=(0.000,0.667,0.546,0.000,0.000,0.546,0.472,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.546,0.667,0.000,0.000,0.472,0.546)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.667,0.546,0.472,0.546)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.492683e+01,3.684692e+01,0.000000e+00,0.000000e+00,3.684692e+01,2.366993e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.684692e+01,5.492683e+01,0.000000e+00,0.000000e+00,2.366993e+01,3.684692e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.492683e+01,3.684692e+01,2.366993e+01,3.684692e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-9.794637e+01,-9.794637e+01,-9.794637e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=3.241305e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.670452e-04, dthydro=4.938064e-04
+MPI [rank 0] End timestep: time=7.521886e-03, dt=3.493463e-04
+MPI [rank 0] Iteration 15: Starting timestep
+MPI [rank 0] Initial: time=7.521886e-03, dt=3.493463e-04
+MPI [rank 0] After TimeIncrement: dt=3.335226e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-9.233914e+01,-9.233914e+01,-9.233914e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-4.572701e+01,-1.313600e+02,-1.313600e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-9.233914e+01,-9.233914e+01,-9.233914e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.400819e+04,-1.400819e+04,-1.400819e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.335226e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.335226e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 16: force=(-9.23391450e+01,-9.23391450e+01,-9.23391450e+01) p=1.09876068e+03 q=0.00000000e+00 vol=3.24130499e+00 time=7.85540826e-03 dt=3.33522620e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.826046e-01, volo=5.273438e-02, v=3.241305e+00, vnew=3.462724e+00, delv=2.214191e-01
+DEBUG elem0 coords: x=(0.000,0.684,0.558,0.000,0.000,0.558,0.480,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.558,0.684,0.000,0.000,0.480,0.558)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.684,0.558,0.480,0.558)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.377001e+01,3.660368e+01,0.000000e+00,0.000000e+00,3.660368e+01,2.397868e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.660368e+01,5.377001e+01,0.000000e+00,0.000000e+00,2.397868e+01,3.660368e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.377001e+01,3.660368e+01,2.397868e+01,3.660368e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-9.233914e+01,-9.233914e+01,-9.233914e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=3.462724e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.471839e-04, dthydro=5.092050e-04
+MPI [rank 0] End timestep: time=7.855408e-03, dt=3.335226e-04
+MPI [rank 0] Iteration 16: Starting timestep
+MPI [rank 0] Initial: time=7.855408e-03, dt=3.335226e-04
+MPI [rank 0] After TimeIncrement: dt=3.235919e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-8.743445e+01,-8.743445e+01,-8.743445e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-5.408329e+01,-1.256642e+02,-1.256642e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-8.743445e+01,-8.743445e+01,-8.743445e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.326413e+04,-1.326413e+04,-1.326413e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.235919e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.235919e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 17: force=(-8.74344519e+01,-8.74344519e+01,-8.74344519e+01) p=9.84176985e+02 q=0.00000000e+00 vol=3.46272413e+00 time=8.17900019e-03 dt=3.23591929e-04
+DEBUG CalcKinematicsForElems elem0: volume=1.942798e-01, volo=5.273438e-02, v=3.462724e+00, vnew=3.684121e+00, delv=2.213967e-01
+DEBUG elem0 coords: x=(0.000,0.701,0.570,0.000,0.000,0.570,0.488,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.570,0.701,0.000,0.000,0.488,0.570)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.701,0.570,0.488,0.570)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.244253e+01,3.618769e+01,0.000000e+00,0.000000e+00,3.618769e+01,2.416697e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.618769e+01,5.244253e+01,0.000000e+00,0.000000e+00,2.416697e+01,3.618769e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.244253e+01,3.618769e+01,2.416697e+01,3.618769e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-8.743445e+01,-8.743445e+01,-8.743445e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=3.684121e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.374497e-04, dthydro=5.264749e-04
+MPI [rank 0] End timestep: time=8.179000e-03, dt=3.235919e-04
+MPI [rank 0] Iteration 17: Starting timestep
+MPI [rank 0] Initial: time=8.179000e-03, dt=3.235919e-04
+MPI [rank 0] After TimeIncrement: dt=3.187248e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-8.306202e+01,-8.306202e+01,-8.306202e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-6.064566e+01,-1.202430e+02,-1.202430e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-8.306202e+01,-8.306202e+01,-8.306202e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.260082e+04,-1.260082e+04,-1.260082e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.187248e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.187248e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 18: force=(-8.30620223e+01,-8.30620223e+01,-8.30620223e+01) p=8.87591863e+02 q=0.00000000e+00 vol=3.68412086e+00 time=8.49772503e-03 dt=3.18724835e-04
+DEBUG CalcKinematicsForElems elem0: volume=2.060577e-01, volo=5.273438e-02, v=3.684121e+00, vnew=3.907464e+00, delv=2.233436e-01
+DEBUG elem0 coords: x=(0.000,0.718,0.582,0.000,0.000,0.582,0.496,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.582,0.718,0.000,0.000,0.496,0.582)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.718,0.582,0.496,0.582)
+DEBUG elem0 velocities: xd=(0.000000e+00,5.097637e+01,3.562263e+01,0.000000e+00,0.000000e+00,3.562263e+01,2.424970e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.562263e+01,5.097637e+01,0.000000e+00,0.000000e+00,2.424970e+01,3.562263e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,5.097637e+01,3.562263e+01,2.424970e+01,3.562263e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-8.306202e+01,-8.306202e+01,-8.306202e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=3.907464e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.373979e-04, dthydro=5.457326e-04
+MPI [rank 0] End timestep: time=8.497725e-03, dt=3.187248e-04
+MPI [rank 0] Iteration 18: Starting timestep
+MPI [rank 0] Initial: time=8.497725e-03, dt=3.187248e-04
+MPI [rank 0] After TimeIncrement: dt=3.186990e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-7.909753e+01,-7.909753e+01,-7.909753e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-6.557483e+01,-1.150084e+02,-1.150084e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-7.909753e+01,-7.909753e+01,-7.909753e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.199939e+04,-1.199939e+04,-1.199939e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.186990e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.186990e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 19: force=(-7.90975284e+01,-7.90975284e+01,-7.90975284e+01) p=8.04658155e+02 q=0.00000000e+00 vol=3.90746448e+00 time=8.81642400e-03 dt=3.18698974e-04
+DEBUG CalcKinematicsForElems elem0: volume=2.180544e-01, volo=5.273438e-02, v=3.907464e+00, vnew=4.134958e+00, delv=2.274931e-01
+DEBUG elem0 coords: x=(0.000,0.733,0.593,0.000,0.000,0.593,0.504,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.593,0.733,0.000,0.000,0.504,0.593)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.733,0.593,0.504,0.593)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.939117e+01,3.492245e+01,0.000000e+00,0.000000e+00,3.492245e+01,2.423602e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.492245e+01,4.939117e+01,0.000000e+00,0.000000e+00,2.423602e+01,3.492245e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.939117e+01,3.492245e+01,2.423602e+01,3.492245e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-7.909753e+01,-7.909753e+01,-7.909753e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=4.134958e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.477775e-04, dthydro=5.672247e-04
+MPI [rank 0] End timestep: time=8.816424e-03, dt=3.186990e-04
+MPI [rank 0] Iteration 19: Starting timestep
+MPI [rank 0] Initial: time=8.816424e-03, dt=3.186990e-04
+MPI [rank 0] After TimeIncrement: dt=3.186990e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-7.544493e+01,-7.544493e+01,-7.544493e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-6.897271e+01,-1.098874e+02,-1.098874e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-7.544493e+01,-7.544493e+01,-7.544493e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.144528e+04,-1.144528e+04,-1.144528e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.186990e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.186990e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 20: force=(-7.54449307e+01,-7.54449307e+01,-7.54449307e+01) p=7.32236591e+02 q=0.00000000e+00 vol=4.13495760e+00 time=9.13512298e-03 dt=3.18698974e-04
+DEBUG CalcKinematicsForElems elem0: volume=2.302161e-01, volo=5.273438e-02, v=4.134958e+00, vnew=4.365580e+00, delv=2.306219e-01
+DEBUG elem0 coords: x=(0.000,0.749,0.604,0.000,0.000,0.604,0.511,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.604,0.749,0.000,0.000,0.511,0.604)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.749,0.604,0.511,0.604)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.772383e+01,3.410604e+01,0.000000e+00,0.000000e+00,3.410604e+01,2.413177e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.410604e+01,4.772383e+01,0.000000e+00,0.000000e+00,2.413177e+01,3.410604e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.772383e+01,3.410604e+01,2.413177e+01,3.410604e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-7.544493e+01,-7.544493e+01,-7.544493e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=4.365580e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.697446e-04, dthydro=5.910527e-04
+MPI [rank 0] End timestep: time=9.135123e-03, dt=3.186990e-04
+MPI [rank 0] Iteration 20: Starting timestep
+MPI [rank 0] Initial: time=9.135123e-03, dt=3.186990e-04
+MPI [rank 0] After TimeIncrement: dt=3.186990e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-7.207682e+01,-7.207682e+01,-7.207682e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-7.088437e+01,-1.048943e+02,-1.048943e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-7.207682e+01,-7.207682e+01,-7.207682e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.093432e+04,-1.093432e+04,-1.093432e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.186990e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.186990e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 21: force=(-7.20768205e+01,-7.20768205e+01,-7.20768205e+01) p=6.68908515e+02 q=0.00000000e+00 vol=4.36557955e+00 time=9.45382195e-03 dt=3.18698974e-04
+DEBUG CalcKinematicsForElems elem0: volume=2.424897e-01, volo=5.273438e-02, v=4.365580e+00, vnew=4.598322e+00, delv=2.327429e-01
+DEBUG elem0 coords: x=(0.000,0.763,0.614,0.000,0.000,0.614,0.519,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.614,0.763,0.000,0.000,0.519,0.614)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.763,0.614,0.519,0.614)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.601028e+01,3.319302e+01,0.000000e+00,0.000000e+00,3.319302e+01,2.394377e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.319302e+01,4.601028e+01,0.000000e+00,0.000000e+00,2.394377e+01,3.319302e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.601028e+01,3.319302e+01,2.394377e+01,3.319302e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-7.207682e+01,-7.207682e+01,-7.207682e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=4.598322e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.803684e-04, dthydro=6.172265e-04
+MPI [rank 0] End timestep: time=9.453822e-03, dt=3.186990e-04
+MPI [rank 0] Iteration 21: Starting timestep
+MPI [rank 0] Initial: time=9.453822e-03, dt=3.186990e-04
+MPI [rank 0] After TimeIncrement: dt=3.186990e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-6.896751e+01,-6.896751e+01,-6.896751e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-7.140615e+01,-1.000483e+02,-1.000483e+02)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-6.896751e+01,-6.896751e+01,-6.896751e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.046263e+04,-1.046263e+04,-1.046263e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=3.186990e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=3.186990e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 22: force=(-6.89675078e+01,-6.89675078e+01,-6.89675078e+01) p=6.13438317e+02 q=0.00000000e+00 vol=4.59832243e+00 time=9.77252092e-03 dt=3.18698974e-04
+DEBUG CalcKinematicsForElems elem0: volume=2.548248e-01, volo=5.273438e-02, v=4.598322e+00, vnew=4.832233e+00, delv=2.339106e-01
+DEBUG elem0 coords: x=(0.000,0.777,0.624,0.000,0.000,0.624,0.526,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.624,0.777,0.000,0.000,0.526,0.624)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.777,0.624,0.526,0.624)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.428411e+01,3.220306e+01,0.000000e+00,0.000000e+00,3.220306e+01,2.367954e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.220306e+01,4.428411e+01,0.000000e+00,0.000000e+00,2.367954e+01,3.220306e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.428411e+01,3.220306e+01,2.367954e+01,3.220306e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-6.896751e+01,-6.896751e+01,-6.896751e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=4.832233e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.906711e-04, dthydro=6.457440e-04
+MPI [rank 0] End timestep: time=9.772521e-03, dt=3.186990e-04
+MPI [rank 0] Iteration 22: Starting timestep
+MPI [rank 0] Initial: time=9.772521e-03, dt=3.186990e-04
+MPI [rank 0] After TimeIncrement: dt=2.274791e-04
+DEBUG CalcForceForNodes: ENTRY numNode=64
+DEBUG CalcForceForNodes: EXIT node0 force=(-6.609303e+01,-6.609303e+01,-6.609303e+01)
+DEBUG CalcForceForNodes: EXIT node1 force=(-7.068242e+01,-9.537181e+01,-9.537181e+01)
+DEBUG CalcAccelerationForNodes: ENTRY numNode=64
+DEBUG CalcAccelerationForNodes: INPUT node0 force=(-6.609303e+01,-6.609303e+01,-6.609303e+01) mass=6.591797e-03
+DEBUG CalcAccelerationForNodes: EXIT node0 accel=(-1.002656e+04,-1.002656e+04,-1.002656e+04)
+DEBUG CalcVelocityForNodes: ENTRY dt=2.274791e-04 u_cut=1.000000e-07 numNode=64
+DEBUG CalcVelocityForNodes: INPUT node0 oldvel=(0.000000e+00,0.000000e+00,0.000000e+00) accel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcVelocityForNodes: EXIT node0 newvel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: ENTRY dt=2.274791e-04 numNode=64
+DEBUG CalcPositionForNodes: INPUT node0 oldpos=(0.000000e+00,0.000000e+00,0.000000e+00) vel=(0.000000e+00,0.000000e+00,0.000000e+00)
+DEBUG CalcPositionForNodes: EXIT node0 newpos=(0.000000e+00,0.000000e+00,0.000000e+00)
+ITER 23: force=(-6.60930251e+01,-6.60930251e+01,-6.60930251e+01) p=5.64750780e+02 q=0.00000000e+00 vol=4.83223307e+00 time=1.00000000e-02 dt=2.27479076e-04
+DEBUG CalcKinematicsForElems elem0: volume=2.636804e-01, volo=5.273438e-02, v=4.832233e+00, vnew=5.000161e+00, delv=1.679281e-01
+DEBUG elem0 coords: x=(0.000,0.787,0.632,0.000,0.000,0.632,0.532,0.000)
+DEBUG elem0 coords: y=(0.000,0.000,0.632,0.787,0.000,0.000,0.532,0.632)
+DEBUG elem0 coords: z=(0.000,0.000,0.000,0.000,0.787,0.632,0.532,0.632)
+DEBUG elem0 velocities: xd=(0.000000e+00,4.306451e+01,3.145518e+01,0.000000e+00,0.000000e+00,3.145518e+01,2.344230e+01,0.000000e+00)
+DEBUG elem0 velocities: yd=(0.000000e+00,0.000000e+00,3.145518e+01,4.306451e+01,0.000000e+00,0.000000e+00,2.344230e+01,3.145518e+01)
+DEBUG elem0 velocities: zd=(0.000000e+00,0.000000e+00,0.000000e+00,0.000000e+00,4.306451e+01,3.145518e+01,2.344230e+01,3.145518e+01)
+MPI [rank 0] After LagrangeLeapFrog: node0 force=(-6.609303e+01,-6.609303e+01,-6.609303e+01)
+MPI [rank 0] After LagrangeLeapFrog: elem0 vol=5.000161e+00
+MPI [rank 0] After LagrangeLeapFrog: dtcourant=6.936816e-04, dthydro=6.691696e-04
+MPI [rank 0] End timestep: time=1.000000e-02, dt=2.274791e-04
+Run completed:
+   Problem size        =  3
+   MPI tasks           =  1
+   Iteration count     =  23
+   Final Origin Energy =  4.001338e+03
+   Testing Plane 0 of Energy Array on rank 0:
+        MaxAbsDiff   = 2.842171e-13
+        TotalAbsDiff = 3.024248e-13
+        MaxRelDiff   = 1.430541e-15
+
+Elapsed time         =     0.0012 (s)
+Grind time (us/z/c)  =   1.979066 (per dom)  (  0.001229 overall)
+FOM                  =  505.28885 (z/s)
+
