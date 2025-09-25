@@ -218,3 +218,4 @@ The load balancing infrastructure is **complete and ready for activation**. All 
 - ✅ Identical numerical results to MPI version
 
 The infrastructure is currently commented out to ensure stability, but can be easily enabled when load balancing is needed for production runs.
+

@@ -1294,7 +1294,20 @@ static inline void LagrangeNodal(Domain &domain)
 
    /* time of boundary condition evaluation is beginning of step for force and
     * acceleration boundary conditions. */
+   
+   // Debug: Print some key domain state before force calculation
+   printf("[ALWAYS] MPI - Before CalcForceForNodes: node0 pos=(%.6e,%.6e,%.6e) vel=(%.6e,%.6e,%.6e)\n",
+          domain.x(0), domain.y(0), domain.z(0),
+          domain.xd(0), domain.yd(0), domain.zd(0));
+   printf("[ALWAYS] MPI - Before CalcForceForNodes: node1 pos=(%.6e,%.6e,%.6e) vel=(%.6e,%.6e,%.6e)\n",
+          domain.x(1), domain.y(1), domain.z(1),
+          domain.xd(1), domain.yd(1), domain.zd(1));
+          
    CalcForceForNodes(domain);
+   
+   // Debug: Print force result  
+   printf("[ALWAYS] MPI - After CalcForceForNodes: node0 force=(%.6e,%.6e,%.6e)\n",
+          domain.fx(0), domain.fy(0), domain.fz(0));
 
 #if USE_MPI
 #ifdef SEDOV_SYNC_POS_VEL_EARLY

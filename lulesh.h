@@ -1,6 +1,9 @@
 #ifndef LULESH_H_INCLUDED
 #define LULESH_H_INCLUDED
 
+// Enable debug output for testing edge/corner communications
+#define LULESH_DEBUG 1
+
 #include "lulesh.decl.h"
 #include <math.h>
 #include <stdlib.h>
@@ -80,6 +83,38 @@ inline real10 FABS(real10 arg) { return fabsl(arg); }
 #define MSG_MONOQ 3072
 
 #define MAX_FIELDS_PER_COMM 6
+
+// Face directions for boundary communication
+#define DIR_XI_M 0
+#define DIR_XI_P 1
+#define DIR_ETA_M 2
+#define DIR_ETA_P 3
+#define DIR_ZETA_M 4
+#define DIR_ZETA_P 5
+
+// Edge directions (12 edges total)
+#define EDGE_XI_M_ETA_M 6
+#define EDGE_XI_M_ETA_P 7
+#define EDGE_XI_P_ETA_M 8
+#define EDGE_XI_P_ETA_P 9
+#define EDGE_XI_M_ZETA_M 10
+#define EDGE_XI_M_ZETA_P 11
+#define EDGE_XI_P_ZETA_M 12
+#define EDGE_XI_P_ZETA_P 13
+#define EDGE_ETA_M_ZETA_M 14
+#define EDGE_ETA_M_ZETA_P 15
+#define EDGE_ETA_P_ZETA_M 16
+#define EDGE_ETA_P_ZETA_P 17
+
+// Corner directions (8 corners total)
+#define CORNER_XI_M_ETA_M_ZETA_M 18
+#define CORNER_XI_M_ETA_M_ZETA_P 19
+#define CORNER_XI_M_ETA_P_ZETA_M 20
+#define CORNER_XI_M_ETA_P_ZETA_P 21
+#define CORNER_XI_P_ETA_M_ZETA_M 22
+#define CORNER_XI_P_ETA_M_ZETA_P 23
+#define CORNER_XI_P_ETA_P_ZETA_M 24
+#define CORNER_XI_P_ETA_P_ZETA_P 25
 
 // Assume 128 byte coherence
 // Assume Real_t is an "integral power of 2" bytes wide
@@ -568,6 +603,12 @@ public:
   void checkBoundaryCompletion();
   void initializeFields();
   void applyBoundaryConditions();
+
+  // Edge and corner communication helpers
+  void packEdgeData(BoundaryMsg *msg, int edgeId);
+  void packCornerData(BoundaryMsg *msg, int cornerId);
+  void unpackEdgeData(BoundaryMsg *msg);
+  void unpackCornerData(BoundaryMsg *msg);
 };
 
 #endif /* LULESH_H_INCLUDED */
