@@ -1,4 +1,7 @@
 mainmodule lulesh {
+  // Register custom reducers
+  initnode void registerMinReal(void);
+
   // Read-only global variables
   readonly CProxy_Main mainProxy;
   readonly CProxy_LuleshChare luleshArray;
@@ -50,7 +53,9 @@ mainmodule lulesh {
     
     // SDAG entry points
     entry void startTimeStep();
-    entry [reductiontarget] void allReduceDone();
+    
+    // LULESH 1.0 style timestep coordination
+    entry [reductiontarget] void updateTimeIncrement(double dt);
     
     // Communication entry points for boundary data
     entry void recvBoundaryData(BoundaryMsg* msg);
@@ -64,7 +69,7 @@ mainmodule lulesh {
     // entry void startLB();
     // entry void ResumeFromSync();
     
-    // SDAG control flow
+    // SDAG control flow with LULESH 1.0 timestep pattern
     entry void runSimulation() {
       serial "init" {
         iterations = 0;
@@ -72,12 +77,63 @@ mainmodule lulesh {
       
       for (iterations = 0; iterations < maxIterations; iterations++) {
         serial "compute" {
-          doTimeStep();
+          // Apply timestep increment (like MPI version does first)
+          timeIncrement();
+          
+          // Perform physics calculations
+          lagrangeNodal();
+          lagrangeElements();
+          
+          // Calculate local timestep constraints and contribute to global min reduction
+          // NOTE: calcTimeConstraints() handles the contribution internally
+          calcTimeConstraints();
         }
         
+<<<<<<< Updated upstream
         // Use barrier synchronization
         when allReduceDone() serial "continue" {
           // Continue to next iteration
+=======
+        // LULESH 1.0 style: wait for global timestep reduction
+        when updateTimeIncrement(double dt) serial "timestep" {
+          // Store old timestep for ratio calculations
+          Real_t olddt = domain->deltatime();
+          
+          // The globally reduced minimum timestep is the new candidate
+          Real_t newdt = dt;
+          
+          // Apply LULESH 2.0 adaptive timestep constraints
+          if ((domain->dtfixed() <= Real_t(0.0)) && (domain->cycle() != Int_t(0)) && (olddt > Real_t(0.0))) {
+            Real_t ratio = newdt / olddt;
+            if (ratio >= Real_t(1.0)) {
+              if (ratio < domain->deltatimemultlb()) {
+                newdt = olddt;
+              } else if (ratio > domain->deltatimemultub()) {
+                newdt = olddt * domain->deltatimemultub();
+              }
+            }
+            
+            if (newdt > domain->dtmax()) {
+              newdt = domain->dtmax();
+            }
+          }
+          
+          // Update domain with processed timestep
+          domain->deltatime() = newdt;
+          domain->time() += newdt;
+          domain->cycle()++;
+          iterations++;
+          
+          // Check if simulation should continue after timestep update
+          if (domain->time() >= domain->stoptime()) {
+            simulationComplete = true;
+          }
+          
+          if (thisIndex.x == 0 && thisIndex.y == 0 && thisIndex.z == 0) {
+            CkPrintf("CHARM++ [%d,%d,%d] Iteration %d: Global timestep dt=%.6e, time=%.6e\n",
+                     thisIndex.x, thisIndex.y, thisIndex.z, domain->cycle(), domain->deltatime(), domain->time());
+          }
+>>>>>>> Stashed changes
         }
       }
       

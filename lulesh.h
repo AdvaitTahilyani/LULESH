@@ -10,6 +10,11 @@
 #include <stdint.h>
 #include <vector>
 
+// Forward declarations for custom reducers
+void registerMinReal(void);
+CkReductionMsg *minReal(int nMsg, CkReductionMsg **msgs);
+extern CkReduction::reducerType min_real;
+
 //**************************************************
 // Allow flexibility for arithmetic representations
 //**************************************************
@@ -579,6 +584,7 @@ public:
   void timeStep();
   void lagrangeNodal();
   void lagrangeElements();
+  void timeIncrement();
   void calcTimeConstraints();
 
   // Communication methods
@@ -589,6 +595,9 @@ public:
   // SDAG methods (runSimulation and allReduceDone are auto-generated)
   void startTimeStep();
   void doTimeStep();
+
+  // LULESH 1.0 style timestep coordination
+  // updateTimeIncrement(Real_t dt) is auto-generated as reduction target
 
   // Synchronization methods
   void boundaryExchangeComplete();

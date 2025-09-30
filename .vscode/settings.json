@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "lulesh.C": "cpp",
+        "lulesh-init.C": "cpp",
+        "lulesh-compute.C": "cpp",
+        "lulesh-util.C": "cpp",
+        "lulesh-mpi-physics.C": "cpp",
+        "lulesh-hourglass.C": "cpp",
+        "lulesh-exact-eos.C": "cpp",
+        "vector": "cpp"
+    },
+    "cmake.sourceDirectory": "/Users/advaittahilyani/LULESH/Lulesh__2.0"
+}
