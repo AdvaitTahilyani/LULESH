@@ -80,11 +80,9 @@ mainmodule lulesh {
         startIterTime = CmiWallTimer();
       }
       for (iterations = 0; iterations < MAX_ITERATIONS; iterations++) {
-        if (iterations % 50 == 0) {
+        if (iterations == 10 || (iterations > 0 && iterations % 100 == 0)) {
           serial {AtSync();}
-          when ResumeFromSync() {
-            serial {CkPrintf("Load Balancing\n");}
-          }
+          when ResumeFromSync() {}
         }
         atomic {
           beginIteration();

@@ -19,7 +19,7 @@
 #define MAX_ITERATIONS 500
 
 #define PERFORM_LOAD_BALANCE false
-#define LB_FREQUENCY 250
+#define LB_FREQUENCY 100
 
 #define PERFORM_CHECKPOINT false
 #define CP_FREQUENCY 350

@@ -1,4 +1,4 @@
-CHARMBASE = /Users/advaittahilyani/PPL/charm/multicore-darwin-arm8
+CHARMBASE = ~/charm
 OPTS = -O3
 CHARMC = $(CHARMBASE)/bin/charmc $(OPTS)
 
